@@ -1,0 +1,196 @@
+[MODELO BASE] Manual de Ajuda - ERP
+
+Versao do documento: {{VERSAO_DOCUMENTO}}
+Data de atualizacao: {{DATA_ATUALIZACAO}}
+ERP: {{NOME_ERP}}
+Modulo: {{NOME_MODULO}}
+Publico-alvo: {{PUBLICO_ALVO}}
+Idioma: pt-BR
+Canal: API Dify
+
+==================================================
+1) VISÃO GERAL
+==================================================
+Objetivo deste modulo:
+{{DESCREVA_O_OBJETIVO_DO_MODULO}}
+
+Quando usar:
+{{DESCREVA_QUANDO_USAR}}
+
+Perfis que podem acessar:
+{{EXEMPLO: ADMINISTRADOR, FINANCEIRO, COMPRAS, VENDAS}}
+
+Pre-requisitos:
+- {{PRE_REQUISITO_1}}
+- {{PRE_REQUISITO_2}}
+
+==================================================
+2) MENU E NAVEGACAO
+==================================================
+Caminho no ERP:
+{{MENU_PRINCIPAL}} > {{SUBMENU}} > {{TELA}}
+
+URL interna (se houver):
+{{URL_INTERNA}}
+
+Permissao necessaria:
+{{PERMISSAO_OU_PERFIL}}
+
+==================================================
+3) CAMPOS DA TELA
+==================================================
+Campo: {{NOME_CAMPO_1}}
+- Tipo: {{TEXTO | NUMERO | DATA | LISTA | CHECKBOX}}
+- Obrigatorio: {{SIM | NAO}}
+- Regra:
+  {{DESCREVA_REGRA_DO_CAMPO}}
+- Exemplo:
+  {{EXEMPLO_DE_PREENCHIMENTO}}
+
+Campo: {{NOME_CAMPO_2}}
+- Tipo: {{TEXTO | NUMERO | DATA | LISTA | CHECKBOX}}
+- Obrigatorio: {{SIM | NAO}}
+- Regra:
+  {{DESCREVA_REGRA_DO_CAMPO}}
+- Exemplo:
+  {{EXEMPLO_DE_PREENCHIMENTO}}
+
+==================================================
+4) PROCESSO PASSO A PASSO
+==================================================
+Objetivo do processo:
+{{EXEMPLO: CADASTRAR UM NOVO CLIENTE}}
+
+Passo 1:
+{{DESCRICAO_DO_PASSO_1}}
+
+Passo 2:
+{{DESCRICAO_DO_PASSO_2}}
+
+Passo 3:
+{{DESCRICAO_DO_PASSO_3}}
+
+Resultado esperado:
+{{DESCREVA_O_RESULTADO}}
+
+==================================================
+5) REGRAS DE NEGOCIO
+==================================================
+Regra 1:
+{{DESCREVA_A_REGRA_1}}
+
+Regra 2:
+{{DESCREVA_A_REGRA_2}}
+
+Regra 3:
+{{DESCREVA_A_REGRA_3}}
+
+==================================================
+6) MENSAGENS E ERROS COMUNS
+==================================================
+Erro: {{CODIGO_OU_TEXTO_DO_ERRO}}
+Possivel causa:
+{{CAUSA_PROVAVEL}}
+Como resolver:
+{{PASSOS_DE_CORRECAO}}
+
+Erro: {{CODIGO_OU_TEXTO_DO_ERRO_2}}
+Possivel causa:
+{{CAUSA_PROVAVEL_2}}
+Como resolver:
+{{PASSOS_DE_CORRECAO_2}}
+
+==================================================
+7) FAQ (PERGUNTAS FREQUENTES)
+==================================================
+Pergunta:
+{{PERGUNTA_1}}
+Resposta:
+{{RESPOSTA_1}}
+
+Pergunta:
+{{PERGUNTA_2}}
+Resposta:
+{{RESPOSTA_2}}
+
+Pergunta:
+{{PERGUNTA_3}}
+Resposta:
+{{RESPOSTA_3}}
+
+==================================================
+8) EXEMPLOS PRATICOS
+==================================================
+Caso de uso 1:
+Contexto:
+{{CONTEXTO_1}}
+Acao:
+{{ACAO_1}}
+Saida esperada:
+{{SAIDA_1}}
+
+Caso de uso 2:
+Contexto:
+{{CONTEXTO_2}}
+Acao:
+{{ACAO_2}}
+Saida esperada:
+{{SAIDA_2}}
+
+==================================================
+9) INTEGRACAO COM API (DIFY)
+==================================================
+ID do documento:
+{{DOC_ID}}
+
+Tags:
+{{TAG_1}}, {{TAG_2}}, {{TAG_3}}
+
+Sugestao de metadata para RAG:
+- modulo: {{NOME_MODULO}}
+- processo: {{NOME_PROCESSO}}
+- perfil: {{PERFIL_USUARIO}}
+- versao: {{VERSAO_DOCUMENTO}}
+- fonte: manual_erp
+
+Texto curto para resumo semantico:
+{{RESUMO_EM_2_A_4_LINHAS}}
+
+Chaves de busca recomendadas:
+{{PALAVRA_CHAVE_1}}, {{PALAVRA_CHAVE_2}}, {{PALAVRA_CHAVE_3}}, {{PALAVRA_CHAVE_4}}
+
+==================================================
+10) CONTROLE DE REVISAO
+==================================================
+Versao: {{VERSAO_DOCUMENTO}}
+Data: {{DATA_ATUALIZACAO}}
+Autor: {{AUTOR}}
+Alteracoes:
+{{DESCREVA_O_QUE_MUDOU}}
+
+Aprovador:
+{{NOME_APROVADOR}}
+
+==================================================
+11) BLOCO OPCIONAL - EXEMPLO PREENCHIDO
+==================================================
+Objetivo do modulo:
+Permitir cadastro e manutencao de fornecedores.
+
+Caminho:
+Cadastros > Compras > Fornecedores
+
+Processo resumido:
+1. Acessar a tela de fornecedores.
+2. Clicar em "Novo".
+3. Preencher CNPJ, Razao Social e Condicao de Pagamento.
+4. Salvar e validar mensagem de sucesso.
+
+Erro comum:
+"CNPJ ja cadastrado"
+Resolucao:
+Pesquisar fornecedor existente e atualizar cadastro, em vez de criar novo.
+
+==================================================
+FIM DO MODELO
+==================================================
