@@ -1,0 +1,239 @@
+MODELO BASE - MANUAL DE AJUDA ERP (PARA BASE DE CONHECIMENTO NO DIFY)
+Versao: 1.0
+Idioma: pt-BR
+Ultima atualizacao: AAAA-MM-DD
+Responsavel: [Equipe/Area]
+
+======================================================================
+1) OBJETIVO DESTE MODELO
+======================================================================
+Este arquivo serve como padrao para criar artigos de ajuda de ERP em
+formato .txt, com estrutura adequada para busca semantica e recuperacao
+de contexto na API Dify.
+
+Principios:
+- Um assunto por artigo (evita mistura de contexto).
+- Linguagem simples, direta e orientada a tarefa.
+- Passos numerados, com resultado esperado.
+- Erros comuns e palavras-chave para melhorar recuperacao.
+
+======================================================================
+2) DIRETRIZES DE REDACAO (ABORDAGEM)
+======================================================================
+Tom de escrita:
+- Claro, objetivo e instrucional.
+- Frases curtas, evitando paragrafos longos.
+- Use verbos de acao: "Clique", "Preencha", "Confirme", "Salve".
+
+Padrao de conteudo:
+- Comece com "o que e" + "quando usar".
+- Informe pre-requisitos antes do passo a passo.
+- Inclua validacao final ("como saber se deu certo").
+- Liste erros frequentes com causa e solucao.
+
+Boas praticas para Dify:
+- Use titulos consistentes (## e ###) para facilitar chunking.
+- Inclua sinonimos e termos do negocio em "Palavras-chave".
+- Evite blocos muito longos; prefira secoes curtas.
+- Repita o nome da funcionalidade nos titulos principais.
+
+======================================================================
+3) ESTRUTURA PADRAO DO ARTIGO
+======================================================================
+Use exatamente esta ordem:
+
+## TITULO
+[Nome da funcionalidade no ERP]
+
+## RESUMO
+[2 a 4 linhas explicando o objetivo da funcionalidade]
+
+## QUANDO USAR
+- [Situacao 1]
+- [Situacao 2]
+- [Situacao 3]
+
+## PRE-REQUISITOS
+- Perfil de acesso: [ex.: Financeiro, Fiscal, Compras]
+- Permissoes necessarias: [ex.: incluir, editar, aprovar]
+- Cadastros previos: [ex.: cliente, produto, CFOP]
+
+## PASSO A PASSO
+1. [Acao detalhada no menu]
+2. [Campo obrigatorio e regra]
+3. [Validacao antes de salvar]
+4. [Confirmacao da operacao]
+
+## RESULTADO ESPERADO
+- [Como validar sucesso no sistema]
+- [Tela, status ou numero gerado]
+
+## ERROS COMUNS E SOLUCOES
+### Erro: [mensagem ou sintoma]
+Causa provavel: [motivo]
+Como resolver:
+1. [acao corretiva]
+2. [acao corretiva]
+
+## FAQ RAPIDO
+### [Pergunta frequente 1]
+Resposta: [resposta objetiva]
+
+### [Pergunta frequente 2]
+Resposta: [resposta objetiva]
+
+## PROCESSOS RELACIONADOS
+- [Nome de processo/artigo relacionado]
+- [Nome de processo/artigo relacionado]
+
+## PALAVRAS-CHAVE
+[lista separada por virgula com termos tecnicos, sinonimos e siglas]
+
+## METADADOS
+Categoria: [Financeiro/Fiscal/Estoque/Compras/Vendas/Controladoria]
+Modulo: [Nome do modulo]
+Sistema: [Nome do ERP]
+Versao do ERP: [x.y.z]
+Publico-alvo: [Operacional, Gestor, TI]
+Atualizado em: [AAAA-MM-DD]
+
+======================================================================
+4) TEMPLATE COPIAVEL (PREENCHER E REPLICAR)
+======================================================================
+## TITULO
+[NOME DA FUNCIONALIDADE]
+
+## RESUMO
+[Descreva em 2 a 4 linhas o que esta funcionalidade faz]
+
+## QUANDO USAR
+- [Caso de uso 1]
+- [Caso de uso 2]
+- [Caso de uso 3]
+
+## PRE-REQUISITOS
+- Perfil de acesso: [ ]
+- Permissoes necessarias: [ ]
+- Cadastros previos: [ ]
+
+## PASSO A PASSO
+1. [ ]
+2. [ ]
+3. [ ]
+4. [ ]
+
+## RESULTADO ESPERADO
+- [ ]
+- [ ]
+
+## ERROS COMUNS E SOLUCOES
+### Erro: [ ]
+Causa provavel: [ ]
+Como resolver:
+1. [ ]
+2. [ ]
+
+## FAQ RAPIDO
+### [Pergunta 1]
+Resposta: [ ]
+
+### [Pergunta 2]
+Resposta: [ ]
+
+## PROCESSOS RELACIONADOS
+- [ ]
+- [ ]
+
+## PALAVRAS-CHAVE
+[termo1, termo2, sigla1, sinonimo1]
+
+## METADADOS
+Categoria: [ ]
+Modulo: [ ]
+Sistema: [ ]
+Versao do ERP: [ ]
+Publico-alvo: [ ]
+Atualizado em: [AAAA-MM-DD]
+
+======================================================================
+5) EXEMPLO PREENCHIDO (REFERENCIA)
+======================================================================
+## TITULO
+Emissao de Nota Fiscal de Saida
+
+## RESUMO
+Este processo permite emitir nota fiscal de saida para faturamento de
+pedido de venda. O artigo explica os campos obrigatorios, validacoes
+fiscais e confirmacao da autorizacao.
+
+## QUANDO USAR
+- Quando um pedido estiver aprovado para faturamento.
+- Quando for necessario gerar NF-e de venda.
+- Quando houver expedicao de mercadoria ao cliente.
+
+## PRE-REQUISITOS
+- Perfil de acesso: Faturamento/Fiscal
+- Permissoes necessarias: incluir nota, transmitir nota
+- Cadastros previos: cliente, produto, natureza de operacao, CFOP
+
+## PASSO A PASSO
+1. Acesse: Faturamento > Notas Fiscais > Nova Nota de Saida.
+2. Selecione o cliente e vincule o pedido de venda.
+3. Confira CFOP, CST, NCM e aliquotas dos itens.
+4. Clique em "Validar" e corrija pendencias, se houver.
+5. Clique em "Transmitir NF-e" e aguarde retorno da SEFAZ.
+
+## RESULTADO ESPERADO
+- Nota fiscal com status "Autorizada".
+- Geracao de numero, serie e chave de acesso da NF-e.
+
+## ERROS COMUNS E SOLUCOES
+### Erro: Rejeicao 386 - CFOP nao permitido para o CSOSN informado
+Causa provavel: combinacao fiscal invalida no item.
+Como resolver:
+1. Ajuste o CFOP conforme operacao de venda.
+2. Revise CSOSN/CST e valide novamente antes da transmissao.
+
+## FAQ RAPIDO
+### Posso transmitir sem validar os itens?
+Resposta: Nao. A validacao reduz rejeicoes e evita inconsistencias fiscais.
+
+### Onde consulto a chave de acesso depois da emissao?
+Resposta: Na tela da nota, aba "Dados da NF-e", campo "Chave de acesso".
+
+## PROCESSOS RELACIONADOS
+- Cancelamento de Nota Fiscal
+- Carta de Correcao Eletronica (CC-e)
+
+## PALAVRAS-CHAVE
+nf-e, nota fiscal, faturamento, cfop, cst, sefaz, transmissao, rejeicao
+
+## METADADOS
+Categoria: Fiscal
+Modulo: Faturamento
+Sistema: ERP [Nome]
+Versao do ERP: 12.3.0
+Publico-alvo: Operacional
+Atualizado em: 2026-05-19
+
+======================================================================
+6) RECOMENDACOES DE ORGANIZACAO DOS ARQUIVOS
+======================================================================
+Sugestao de nomes de arquivo:
+- erp_fiscal_emissao_nfe.txt
+- erp_financeiro_baixa_titulo.txt
+- erp_estoque_inventario_rotativo.txt
+
+Convencao sugerida:
+[sistema]_[categoria]_[funcionalidade].txt
+
+Granularidade recomendada:
+- 1 arquivo por processo principal.
+- Se processo for muito grande, dividir por etapa (cadastro, execucao,
+  conferencia, correcao de erros), mantendo links entre artigos.
+
+Controle de qualidade antes de publicar:
+- Passos estao completos e testados?
+- Erros comuns refletem casos reais?
+- Palavras-chave contem sinonimos usados pelos usuarios?
+- Metadados estao preenchidos corretamente?
