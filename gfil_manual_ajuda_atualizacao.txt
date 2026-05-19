@@ -1,0 +1,218 @@
+[MANUAL DE AJUDA] Atualizacao do Sistema GFIL
+
+Versao do documento: 1.0
+Data de atualizacao: 2026-05-19
+ERP: GFIL
+Modulo: Atualizacao do Sistema
+Publico-alvo: Usuarios administradores e responsaveis de TI
+Idioma: pt-BR
+Canal: API Dify
+
+==================================================
+1) VISAO GERAL
+==================================================
+Objetivo deste modulo:
+Orientar o usuario no processo seguro de atualizacao do GFIL para a versao mais recente disponivel.
+
+Quando usar:
+- Sempre que houver nova versao publicada no site GFIL.
+- Como rotina preventiva, ao menos uma vez a cada 30 dias.
+
+Perfis que podem acessar:
+- Administrador do sistema
+- Responsavel de TI
+- Usuario com permissao de instalacao no Windows
+
+Pre-requisitos:
+- Acesso ao site GFIL para download e leitura das novidades
+- Permissao de "Executar como administrador" no Windows
+- Backup recente da base de dados
+
+==================================================
+2) MENU E NAVEGACAO
+==================================================
+Caminho no site GFIL (novidades):
+Downloads > Atualizacao > Novidades no Sistema
+
+Caminho no site GFIL (download):
+Downloads > Atualizacao > Baixar
+
+Caminho alternativo no programa GFIL:
+Utilidades > Atualizar a Versao do Sistema
+
+Permissao necessaria:
+Perfil com acesso ao ambiente e autorizacao para atualizar programas.
+
+==================================================
+3) CAMPOS / INFORMACOES IMPORTANTES
+==================================================
+Informacao: Versao atual instalada
+- Tipo: Texto
+- Obrigatorio: Sim
+- Regra:
+  Deve ser anotada antes da atualizacao para comparar as novidades de todas as versoes posteriores.
+- Onde consultar:
+  Tela de login do GFIL.
+
+Informacao: Lista de novidades por versao
+- Tipo: Lista/Texto
+- Obrigatorio: Sim
+- Regra:
+  Ler cuidadosamente todas as mudancas versao a versao entre a versao atual e a ultima disponivel.
+- Onde consultar:
+  Site GFIL, menu de Novidades no Sistema.
+
+==================================================
+4) PROCESSO PASSO A PASSO
+==================================================
+Objetivo do processo:
+Atualizar o GFIL com seguranca, evitando perda de dados e reduzindo risco de corrupcao da base.
+
+Passo 1 - Executar backup (copia de seguranca):
+Embora a atualizacao nao tenha objetivo de alterar cadastros e lancamentos, incidentes podem ocorrer.
+Manter backup atualizado e imprescindivel para recuperacao em caso de acidente.
+
+Passo 2 - Desativar o GFILServer:
+Se utilizar GFILMob ou GFIL estacao web, desative o GFILMobServer no menu tray (ao lado do relogio do Windows) antes de atualizar.
+
+Passo 3 - Anotar versao atual:
+Identifique e registre a versao em uso na tela de login.
+
+Passo 4 - Analisar novidades da versao:
+Acesse "Downloads > Atualizacao > Novidades no Sistema" e revise todas as mudancas implementadas apos sua versao atual.
+
+Passo 5 - Validar providencias previas e posteriores:
+Algumas mudancas exigem acoes antes e/ou depois da atualizacao. Revise as notas com atencao antes de iniciar.
+
+Passo 6 - Fechar GFIL e auxiliares em todas as instancias:
+Encerrar GFIL, GFILMob, GFILServer, Busca Precos GFIL, Gerenciador de Backup e/ou GFILNet em todas as maquinas/instancias em uso.
+
+Passo 7 - Baixar o atualizador:
+No site GFIL, em "Downloads > Atualizacao > Baixar", faca o download do arquivo e execute como administrador no Windows.
+
+Passo 8 - Usar alternativa de download (quando aplicavel):
+Tambem e possivel baixar pelo proprio GFIL em "Utilidades > Atualizar a Versao do Sistema".
+Mesmo assim, todos os demais passos de seguranca continuam obrigatorios.
+Observacao: o GFIL roda off-line; se a maquina do GFIL nao tiver internet, baixe em outra maquina e leve o arquivo para execucao local.
+
+Passo 9 - Atualizar programas auxiliares:
+- Gerenciador de backup: atualizado automaticamente com o GFIL
+- GFILMob: atualizar via Play Store
+- GFILServer e Busca Precos GFIL: atualizar via menu "Downloads" no site GFIL
+
+Resultado esperado:
+GFIL atualizado para a ultima versao disponivel, com ambiente consistente e sem perda de dados.
+
+==================================================
+5) REGRAS DE NEGOCIO
+==================================================
+Regra 1:
+Nao existe periodicidade fixa para lancamentos, mas cerca de 10 novas versoes sao disponibilizadas por ano.
+
+Regra 2:
+A recomendacao operacional minima e atualizar o sistema ao menos uma vez a cada 30 dias.
+
+Regra 3:
+A atualizacao e gratuita pelo desenvolvedor GFIL, porem a efetivacao e responsabilidade do usuario.
+
+Regra 4:
+A versao para download e sempre a ultima; a atualizacao deve ir da versao instalada diretamente para a versao mais recente.
+
+Regra 5:
+A leitura das novidades deve ser minuciosa, versao a versao, para identificar impactos e acoes obrigatorias.
+
+==================================================
+6) MENSAGENS, ALERTAS E RISCOS COMUNS
+==================================================
+Alerta: "Atualizacao sem backup recente"
+Possivel causa:
+Ignorar o procedimento preventivo antes de executar o atualizador.
+Como resolver:
+Interromper o processo, gerar backup valido e somente depois retomar a atualizacao.
+
+Alerta: "Programas em execucao durante atualizacao"
+Possivel causa:
+GFIL ou modulos auxiliares permaneceram abertos.
+Como resolver:
+Fechar todas as instancias e reiniciar o processo de atualizacao.
+
+Risco: "Inconsistencia/corrupcao de base por procedimento incorreto"
+Possivel causa:
+Atualizacao executada com servicos ativos, operacoes abertas ou sem validacao das novidades.
+Como resolver:
+Seguir integralmente o passo a passo, com backup e checklist previo.
+
+==================================================
+7) FAQ (PERGUNTAS FREQUENTES)
+==================================================
+Pergunta:
+A atualizacao altera meus cadastros e lancamentos?
+Resposta:
+Nao. O processo de atualizacao nao visa alterar os dados operacionais. Ainda assim, backup e obrigatorio por seguranca.
+
+Pergunta:
+Preciso instalar todas as versoes intermediarias?
+Resposta:
+Nao. A atualizacao e feita direto da sua versao atual para a ultima disponivel.
+
+Pergunta:
+Se a maquina do GFIL nao tiver internet, consigo atualizar?
+Resposta:
+Sim. Faca o download em outra maquina com internet e execute o arquivo de atualizacao na maquina do GFIL.
+
+==================================================
+8) EXEMPLOS PRATICOS
+==================================================
+Caso de uso 1:
+Contexto:
+Empresa esta ha 3 meses sem atualizar o GFIL.
+Acao:
+Anotar versao atual, revisar novidades de todas as versoes posteriores, fechar instancias e executar atualizador como administrador.
+Saida esperada:
+Sistema atualizado e equipe ciente das mudancas funcionais.
+
+Caso de uso 2:
+Contexto:
+Servidor sem internet, estacao principal com GFIL em uso diario.
+Acao:
+Baixar atualizador em maquina auxiliar com internet, copiar arquivo para o servidor, executar atualizacao local apos backup e fechamento de todos os modulos.
+Saida esperada:
+Atualizacao concluida em ambiente off-line sem interrupcao de integridade de dados.
+
+==================================================
+9) INTEGRACAO COM API (DIFY)
+==================================================
+ID do documento:
+gfil-ajuda-atualizacao-sistema-v1
+
+Tags:
+gfil, atualizacao, versao, backup, gfilmob, gfilserver
+
+Sugestao de metadata para RAG:
+- modulo: atualizacao_sistema
+- processo: atualizar_versao_gfil
+- perfil: administrador_ti
+- versao: 1.0
+- fonte: manual_gfil
+
+Texto curto para resumo semantico:
+Guia de atualizacao do GFIL com foco em seguranca operacional. Define frequencia recomendada, obrigatoriedade de backup, analise de novidades por versao e fechamento de todos os modulos antes de executar o atualizador.
+
+Chaves de busca recomendadas:
+atualizar gfil, backup gfil, gfilserver, novidades da versao, download atualizador, atualizacao offline
+
+==================================================
+10) CONTROLE DE REVISAO
+==================================================
+Versao: 1.0
+Data: 2026-05-19
+Autor: Assistente IA
+Alteracoes:
+Estruturacao do texto original em formato de manual padrao para API Dify.
+
+Aprovador:
+Pendente
+
+==================================================
+FIM DO DOCUMENTO
+==================================================
