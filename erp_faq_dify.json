@@ -1,0 +1,371 @@
+{
+  "metadata": {
+    "title": "FAQ ERP para Base de Conhecimento",
+    "language": "pt-BR",
+    "version": "1.0.0",
+    "target": "dify-api",
+    "notes": "Lista de perguntas e respostas para ingestao em dataset no Dify."
+  },
+  "items": [
+    {
+      "id": "ERP-001",
+      "categoria": "geral",
+      "pergunta": "O que e um ERP e qual o principal beneficio para a empresa?",
+      "resposta": "ERP e um sistema integrado de gestao empresarial. O principal beneficio e centralizar dados e processos em uma unica plataforma, reduzindo retrabalho e melhorando a tomada de decisao."
+    },
+    {
+      "id": "ERP-002",
+      "categoria": "geral",
+      "pergunta": "Qual a diferenca entre ERP e sistema financeiro isolado?",
+      "resposta": "Um sistema financeiro isolado cobre apenas contas e fluxo de caixa. O ERP integra financeiro, vendas, compras, estoque, fiscal e outros modulos, compartilhando dados em tempo real."
+    },
+    {
+      "id": "ERP-003",
+      "categoria": "geral",
+      "pergunta": "Quais areas normalmente usam um ERP?",
+      "resposta": "As areas mais comuns sao vendas, compras, estoque, faturamento, financeiro, fiscal, contabilidade, producao, RH e controladoria."
+    },
+    {
+      "id": "ERP-004",
+      "categoria": "geral",
+      "pergunta": "Como saber se a implantacao do ERP esta dando certo?",
+      "resposta": "A implantacao e considerada bem sucedida quando os processos chave estao operando sem planilhas paralelas, os indicadores melhoram e os usuarios executam rotinas com menor erro e maior velocidade."
+    },
+    {
+      "id": "ERP-005",
+      "categoria": "geral",
+      "pergunta": "O ERP substitui todos os sistemas legados?",
+      "resposta": "Nem sempre. Em muitos cenarios, o ERP vira o sistema central e integra com sistemas especialistas como ecommerce, WMS, CRM ou BI."
+    },
+    {
+      "id": "ERP-006",
+      "categoria": "geral",
+      "pergunta": "Qual o papel do cadastro mestre no ERP?",
+      "resposta": "O cadastro mestre define dados base como clientes, fornecedores, produtos, impostos e plano de contas. Qualidade nesses cadastros evita erros em todos os processos."
+    },
+    {
+      "id": "ERP-007",
+      "categoria": "geral",
+      "pergunta": "Por que padronizar processos antes de automatizar no ERP?",
+      "resposta": "Automatizar processos sem padrao apenas acelera erros. A padronizacao garante consistencia, melhora controles e facilita auditoria."
+    },
+    {
+      "id": "ERP-008",
+      "categoria": "geral",
+      "pergunta": "Quais KPIs basicos devem ser acompanhados no ERP?",
+      "resposta": "KPIs comuns incluem margem de contribuicao, giro de estoque, prazo medio de recebimento, inadimplencia, OTIF, acuracidade de inventario e fechamento contabil no prazo."
+    },
+    {
+      "id": "ERP-009",
+      "categoria": "cadastros",
+      "pergunta": "Quais dados minimos devem existir no cadastro de cliente?",
+      "resposta": "Razao social, nome fantasia, CNPJ ou CPF, inscricao estadual quando aplicavel, endereco completo, condicao de pagamento, limite de credito e dados fiscais."
+    },
+    {
+      "id": "ERP-010",
+      "categoria": "cadastros",
+      "pergunta": "Como evitar duplicidade de clientes e fornecedores?",
+      "resposta": "Use validacao por CNPJ ou CPF, regras de busca por nome semelhante e fluxo de aprovacao para novos cadastros."
+    },
+    {
+      "id": "ERP-011",
+      "categoria": "cadastros",
+      "pergunta": "Quais campos sao criticos no cadastro de produto?",
+      "resposta": "Codigo interno, descricao, unidade de medida, NCM, CFOP padrao quando aplicavel, CST, origem, peso, dimensoes e politica de estoque."
+    },
+    {
+      "id": "ERP-012",
+      "categoria": "cadastros",
+      "pergunta": "Quando devo usar variacao de produto no ERP?",
+      "resposta": "Use variacoes quando o mesmo produto muda por atributo como tamanho, cor ou voltagem e precisa de controle separado de estoque e precos."
+    },
+    {
+      "id": "ERP-013",
+      "categoria": "cadastros",
+      "pergunta": "Como definir tabela de preco no ERP?",
+      "resposta": "Crie tabelas por canal, regiao ou perfil de cliente, com vigencia e regras de desconto claras para evitar divergencias comerciais."
+    },
+    {
+      "id": "ERP-014",
+      "categoria": "cadastros",
+      "pergunta": "Qual a importancia de classificar produtos por familia e categoria?",
+      "resposta": "A classificacao facilita analises gerenciais, politicas de compra, curva ABC e estrategias de precificacao."
+    },
+    {
+      "id": "ERP-015",
+      "categoria": "vendas",
+      "pergunta": "Quais etapas compoem o ciclo de vendas no ERP?",
+      "resposta": "As etapas comuns sao cotacao, pedido, analise de credito, separacao, faturamento, expedicao e cobranca."
+    },
+    {
+      "id": "ERP-016",
+      "categoria": "vendas",
+      "pergunta": "Como o ERP trata limite de credito do cliente?",
+      "resposta": "O sistema compara o valor do novo pedido com saldo disponivel de credito e pode bloquear ou enviar para aprovacao conforme regra."
+    },
+    {
+      "id": "ERP-017",
+      "categoria": "vendas",
+      "pergunta": "O que significa pedido em backorder?",
+      "resposta": "Backorder indica que o pedido foi registrado, mas nao pode ser atendido integralmente por falta de estoque no momento."
+    },
+    {
+      "id": "ERP-018",
+      "categoria": "vendas",
+      "pergunta": "Como funciona a reserva de estoque para pedidos?",
+      "resposta": "Ao confirmar pedido, o ERP pode reservar quantidades para evitar venda duplicada e garantir prioridade de atendimento."
+    },
+    {
+      "id": "ERP-019",
+      "categoria": "vendas",
+      "pergunta": "Qual a diferenca entre faturar parcial e total?",
+      "resposta": "Faturamento total emite nota para todo o pedido. Faturamento parcial emite por parte dos itens ou quantidades conforme disponibilidade."
+    },
+    {
+      "id": "ERP-020",
+      "categoria": "vendas",
+      "pergunta": "Como o ERP calcula comissao de vendedores?",
+      "resposta": "A comissao pode ser calculada por percentual sobre valor faturado, recebido ou margem, com regras por produto, cliente ou campanha."
+    },
+    {
+      "id": "ERP-021",
+      "categoria": "vendas",
+      "pergunta": "O ERP pode integrar com ecommerce e marketplace?",
+      "resposta": "Sim. Integracoes comuns sincronizam produtos, estoque, pedidos, status de envio e documentos fiscais."
+    },
+    {
+      "id": "ERP-022",
+      "categoria": "vendas",
+      "pergunta": "Como reduzir erros de precificacao em pedidos?",
+      "resposta": "Use tabela de preco com vigencia, regras de desconto por alçada e bloqueio para excecoes sem aprovacao."
+    },
+    {
+      "id": "ERP-023",
+      "categoria": "compras",
+      "pergunta": "Quais etapas do processo de compras sao recomendadas?",
+      "resposta": "Solicitacao interna, cotacao com fornecedores, aprovacao, pedido de compra, recebimento e conferencia fiscal e financeira."
+    },
+    {
+      "id": "ERP-024",
+      "categoria": "compras",
+      "pergunta": "Como o ERP ajuda na negociacao com fornecedores?",
+      "resposta": "O sistema apresenta historico de preco, prazo, qualidade e volume comprado, apoiando negociacoes mais objetivas."
+    },
+    {
+      "id": "ERP-025",
+      "categoria": "compras",
+      "pergunta": "O que e lead time de compra e por que monitorar?",
+      "resposta": "Lead time de compra e o tempo entre emitir o pedido e receber o material. Monitorar esse indicador melhora planejamento e evita ruptura."
+    },
+    {
+      "id": "ERP-026",
+      "categoria": "compras",
+      "pergunta": "Como definir ponto de reposicao no ERP?",
+      "resposta": "Considere consumo medio, lead time e estoque de seguranca. O ERP gera sugestoes de compra quando o saldo chega ao limite configurado."
+    },
+    {
+      "id": "ERP-027",
+      "categoria": "compras",
+      "pergunta": "Qual a funcao da aprovacao por alçada em compras?",
+      "resposta": "Ela controla risco e gasto, exigindo aprovacoes conforme valor, centro de custo ou tipo de item."
+    },
+    {
+      "id": "ERP-028",
+      "categoria": "compras",
+      "pergunta": "Como evitar compras fora de contrato?",
+      "resposta": "Cadastre contratos e tabelas de fornecimento, bloqueie fornecedores nao homologados e exija referencia contratual no pedido."
+    },
+    {
+      "id": "ERP-029",
+      "categoria": "estoque",
+      "pergunta": "Qual a diferenca entre estoque fisico e estoque contabil?",
+      "resposta": "Estoque fisico e o que existe no armazem. Estoque contabil e o saldo registrado no sistema. Divergencias indicam falha de processo."
+    },
+    {
+      "id": "ERP-030",
+      "categoria": "estoque",
+      "pergunta": "Como melhorar a acuracidade do estoque?",
+      "resposta": "Padronize recebimento e expedicao, use enderecamento, leitura por codigo de barras e inventario ciclico frequente."
+    },
+    {
+      "id": "ERP-031",
+      "categoria": "estoque",
+      "pergunta": "O que e inventario ciclico no ERP?",
+      "resposta": "E a contagem periodica de parte dos itens, sem parar a operacao, para corrigir saldos e aumentar confiabilidade."
+    },
+    {
+      "id": "ERP-032",
+      "categoria": "estoque",
+      "pergunta": "Como o ERP trata lote e validade?",
+      "resposta": "Cada entrada gera lote com data de validade, permitindo rastreabilidade e regras FEFO na separacao."
+    },
+    {
+      "id": "ERP-033",
+      "categoria": "estoque",
+      "pergunta": "Qual a diferenca entre FIFO, LIFO e media ponderada?",
+      "resposta": "Sao criterios de valorizacao de estoque. FIFO considera os itens mais antigos, LIFO os mais recentes e media ponderada calcula custo medio."
+    },
+    {
+      "id": "ERP-034",
+      "categoria": "estoque",
+      "pergunta": "Como registrar perdas e avarias corretamente?",
+      "resposta": "Use movimentacao especifica de ajuste com motivo, aprovacao e evidencia para manter rastreabilidade e impacto contabil correto."
+    },
+    {
+      "id": "ERP-035",
+      "categoria": "estoque",
+      "pergunta": "O que e enderecamento logistico no ERP?",
+      "resposta": "E a definicao de ruas, modulos, niveis e posicoes para localizar itens rapidamente e reduzir erro operacional."
+    },
+    {
+      "id": "ERP-036",
+      "categoria": "estoque",
+      "pergunta": "Como calcular giro de estoque?",
+      "resposta": "Giro de estoque pode ser calculado como custo das mercadorias vendidas dividido pelo estoque medio no periodo."
+    },
+    {
+      "id": "ERP-037",
+      "categoria": "financeiro",
+      "pergunta": "Qual a diferenca entre contas a pagar e contas a receber?",
+      "resposta": "Contas a pagar sao obrigacoes com fornecedores e despesas. Contas a receber sao valores de vendas e servicos a receber de clientes."
+    },
+    {
+      "id": "ERP-038",
+      "categoria": "financeiro",
+      "pergunta": "Como o ERP apoia o fluxo de caixa projetado?",
+      "resposta": "O sistema consolida vencimentos futuros de pagar e receber, permitindo prever saldo diario e tomar decisoes de caixa."
+    },
+    {
+      "id": "ERP-039",
+      "categoria": "financeiro",
+      "pergunta": "O que e conciliacao bancaria automatica?",
+      "resposta": "E a comparacao entre extrato bancario e lancamentos internos, com identificacao de divergencias e baixa automatica quando ha correspondencia."
+    },
+    {
+      "id": "ERP-040",
+      "categoria": "financeiro",
+      "pergunta": "Como tratar inadimplencia no ERP?",
+      "resposta": "Configure politicas de cobranca por faixa de atraso, juros e multa, bloqueio de novos pedidos e registro de interacoes com cliente."
+    },
+    {
+      "id": "ERP-041",
+      "categoria": "financeiro",
+      "pergunta": "Como funciona rateio de despesas por centro de custo?",
+      "resposta": "A despesa total e distribuida com base em regras como percentual fixo, consumo ou quantidade de colaboradores por area."
+    },
+    {
+      "id": "ERP-042",
+      "categoria": "financeiro",
+      "pergunta": "Qual a importancia do plano de contas no ERP?",
+      "resposta": "O plano de contas organiza classificacao contabil e gerencial, facilitando demonstrativos, analise de resultado e compliance."
+    },
+    {
+      "id": "ERP-043",
+      "categoria": "financeiro",
+      "pergunta": "O ERP pode controlar orcamento por area?",
+      "resposta": "Sim. E possivel definir teto orcamentario por centro de custo, conta e periodo, com alertas e bloqueios de excedente."
+    },
+    {
+      "id": "ERP-044",
+      "categoria": "financeiro",
+      "pergunta": "Como reduzir erros de fechamento financeiro mensal?",
+      "resposta": "Padronize calendario de fechamento, use checklists por modulo, concilie bancos diariamente e valide pendencias antes do encerramento."
+    },
+    {
+      "id": "ERP-045",
+      "categoria": "fiscal-contabil",
+      "pergunta": "Qual a relacao entre faturamento e obrigacoes fiscais?",
+      "resposta": "Cada nota fiscal gera impactos de tributos e escritutacao. O ERP deve calcular impostos e gerar informacoes para apuracao e declaracoes."
+    },
+    {
+      "id": "ERP-046",
+      "categoria": "fiscal-contabil",
+      "pergunta": "Como o ERP ajuda no SPED e demais obrigacoes acessorias?",
+      "resposta": "O sistema consolida dados fiscais e contabiliza eventos para gerar arquivos no layout exigido pelos orgaos reguladores."
+    },
+    {
+      "id": "ERP-047",
+      "categoria": "fiscal-contabil",
+      "pergunta": "Quando usar CFOP de venda interna ou interestadual?",
+      "resposta": "Depende da natureza da operacao e da UF de origem e destino. O ERP pode sugerir CFOP com base na configuracao fiscal."
+    },
+    {
+      "id": "ERP-048",
+      "categoria": "fiscal-contabil",
+      "pergunta": "O que e contabilizacao automatica no ERP?",
+      "resposta": "E o lancamento contabil gerado automaticamente a partir de eventos de negocio, como faturamento, recebimento, compra e pagamento."
+    },
+    {
+      "id": "ERP-049",
+      "categoria": "fiscal-contabil",
+      "pergunta": "Como garantir consistencia entre fiscal e contabil?",
+      "resposta": "Use regras integradas, parametros revisados, conciliacao periodica entre modulos e bloqueio de alteracoes sem trilha de auditoria."
+    },
+    {
+      "id": "ERP-050",
+      "categoria": "fiscal-contabil",
+      "pergunta": "Qual a utilidade da trilha de auditoria no ERP?",
+      "resposta": "A trilha registra quem alterou o que, quando e por qual motivo, apoiando compliance, investigacao de erros e auditorias externas."
+    },
+    {
+      "id": "ERP-051",
+      "categoria": "producao",
+      "pergunta": "O que e estrutura de produto (BOM) no ERP?",
+      "resposta": "BOM e a lista de componentes necessarios para fabricar um item, com quantidades e sequencia de consumo."
+    },
+    {
+      "id": "ERP-052",
+      "categoria": "producao",
+      "pergunta": "Como o ERP calcula necessidade de materiais na producao?",
+      "resposta": "A partir da demanda e da BOM, o sistema compara estoque disponivel e gera necessidades de compra ou fabricacao."
+    },
+    {
+      "id": "ERP-053",
+      "categoria": "producao",
+      "pergunta": "Qual a diferenca entre ordem de producao planejada e liberada?",
+      "resposta": "Planejada indica intencao e simulacao de capacidade. Liberada autoriza execucao no piso de fabrica."
+    },
+    {
+      "id": "ERP-054",
+      "categoria": "producao",
+      "pergunta": "Como apontar consumo real de materiais na fabrica?",
+      "resposta": "Use apontamento por ordem, lote e operacao para registrar consumo real, perdas e tempo, atualizando custo de producao."
+    },
+    {
+      "id": "ERP-055",
+      "categoria": "producao",
+      "pergunta": "O ERP pode controlar manutencao de maquinas?",
+      "resposta": "Sim. Muitos ERPs incluem manutencao preventiva e corretiva com ordens de servico, agenda e custo de manutencao."
+    },
+    {
+      "id": "ERP-056",
+      "categoria": "rh",
+      "pergunta": "Quais processos de RH podem ser integrados ao ERP?",
+      "resposta": "Folha de pagamento, ponto, beneficios, reembolso, provisoes trabalhistas e contabilizacao de encargos."
+    },
+    {
+      "id": "ERP-057",
+      "categoria": "seguranca",
+      "pergunta": "Como controlar permissao de usuarios no ERP?",
+      "resposta": "Adote perfil por funcao, principio do menor privilegio, autenticacao forte e revisao periodica de acessos."
+    },
+    {
+      "id": "ERP-058",
+      "categoria": "seguranca",
+      "pergunta": "Por que separar ambiente de homologacao e producao?",
+      "resposta": "A separacao evita impacto no negocio durante testes, reduz risco de dados incorretos e melhora qualidade de implantacoes."
+    },
+    {
+      "id": "ERP-059",
+      "categoria": "integracao",
+      "pergunta": "Qual a melhor forma de integrar ERP com sistemas externos?",
+      "resposta": "Priorize APIs padronizadas, fila para processamento assincrono, monitoramento de erros e reconciliacao de dados."
+    },
+    {
+      "id": "ERP-060",
+      "categoria": "suporte",
+      "pergunta": "Quais boas praticas para uma base de conhecimento de ERP?",
+      "resposta": "Organize por modulo, mantenha perguntas objetivas, atualize sempre que houver mudanca de processo e use exemplos reais de operacao."
+    }
+  ]
+}
