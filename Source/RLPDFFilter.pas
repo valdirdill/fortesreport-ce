@@ -4,13 +4,13 @@ unit RLPDFFilter;
 interface
 
 uses
-  SysUtils, Classes, Math, Jpeg, DateUtils,
+  SysUtils, Classes, Math, Jpeg,
 {$ifdef VCL}
   Windows, Graphics, RLMetaVCL, 
 {$else}
   Types, QGraphics, RLMetaCLX,
 {$endif}
-  RLMetaFile, RLConsts, RLTypes, RLUtils, RLFilters, RlCompilerConsts;
+  RLMetaFile, RLConsts, RLTypes, RLUtils, RLFilters;
 
 const
   PDF_FILEVERSION = '1.2';
@@ -391,7 +391,7 @@ var
 
 implementation
 
-uses StrUtils;
+uses StrUtils, DateUtils, RlCompilerConsts;
 
 const
   NULLPAPERSIZE: TRLPDFFilterPaperSizeType = (Width: 0; Height: 0);
