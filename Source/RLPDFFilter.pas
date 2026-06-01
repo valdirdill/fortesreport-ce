@@ -4,13 +4,13 @@ unit RLPDFFilter;
 interface
 
 uses
-  SysUtils, Classes, Math, Jpeg,
+  SysUtils, Classes, Math, Jpeg, DateUtils,
 {$ifdef VCL}
   Windows, Graphics, RLMetaVCL, 
 {$else}
   Types, QGraphics, RLMetaCLX,
 {$endif}
-  RLMetaFile, RLConsts, RLTypes, RLUtils, RLFilters;
+  RLMetaFile, RLConsts, RLTypes, RLUtils, RLFilters, RlCompilerConsts;
 
 const
   PDF_FILEVERSION = '1.2';
@@ -1984,11 +1984,18 @@ var
   Y, M, D, H, N, S, L: Word;
   dt: TDateTime;
 begin
+  {$if CompilerVersion >= cvDelphiXE}
+  dt := TTimeZone.Local.ToUniversalTime(Now);
+  {$else}
   dt := Now;
+  {$ifend}
   DecodeDate(dt, Y, M, D);
   DecodeTime(dt, H, N, S, L);
   Result := 'D:' + PDF_Zeros(Y, 4) + PDF_Zeros(M, 2) + PDF_Zeros(D, 2) +
     PDF_Zeros(H, 2) + PDF_Zeros(N, 2) + PDF_Zeros(S, 2);
+  {$if CompilerVersion >= cvDelphiXE}
+  Result := Result + 'Z';
+  {$ifend}
 end;
 
 // String de referência ao objeto aIndex
