@@ -391,7 +391,7 @@ var
 
 implementation
 
-uses StrUtils;
+uses StrUtils, DateUtils, RlCompilerConsts;
 
 const
   NULLPAPERSIZE: TRLPDFFilterPaperSizeType = (Width: 0; Height: 0);
@@ -1984,11 +1984,18 @@ var
   Y, M, D, H, N, S, L: Word;
   dt: TDateTime;
 begin
+  {$if CompilerVersion >= cvDelphiXE}
+  dt := TTimeZone.Local.ToUniversalTime(Now);
+  {$else}
   dt := Now;
+  {$ifend}
   DecodeDate(dt, Y, M, D);
   DecodeTime(dt, H, N, S, L);
   Result := 'D:' + PDF_Zeros(Y, 4) + PDF_Zeros(M, 2) + PDF_Zeros(D, 2) +
     PDF_Zeros(H, 2) + PDF_Zeros(N, 2) + PDF_Zeros(S, 2);
+  {$if CompilerVersion >= cvDelphiXE}
+  Result := Result + 'Z';
+  {$ifend}
 end;
 
 // String de referência ao objeto aIndex
