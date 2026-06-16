@@ -1,0 +1,22 @@
+{
+  "name": "firebird-web-api",
+  "version": "1.0.0",
+  "description": "Exemplo de API web com conexao Firebird e consumo de API externa.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/config.js && node --check src/db.js && node --check src/apiConsumer.js && node --check src/server.js",
+    "test": "npm run check"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "node-firebird": "^2.3.2"
+  }
+}
