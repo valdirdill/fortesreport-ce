@@ -42,9 +42,15 @@ async function ping() {
 }
 
 function closePool() {
-  return new Promise((resolve) => {
-    pool.destroy();
-    resolve();
+  return new Promise((resolve, reject) => {
+    pool.destroy((error) => {
+      if (error) {
+        reject(error);
+        return;
+      }
+
+      resolve();
+    });
   });
 }
 

@@ -5,7 +5,7 @@ Exemplo em Node.js/Express para conectar em banco Firebird, consultar dados e co
 ## Requisitos
 
 - Node.js 18 ou superior
-- Firebird Server acessivel pela maquina da API
+- Firebird Server 2.5 ou superior acessivel pela maquina da API
 - Banco `.fdb` existente
 
 ## Configuracao
