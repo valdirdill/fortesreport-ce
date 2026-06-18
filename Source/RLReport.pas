@@ -12705,7 +12705,7 @@ begin
           if F = nil then
             raise Exception.Create(LocaleStrings.LS_NotFoundStr +
               ': ' + Name + '.DataField "' + K + '"');
-          Result := Result + F.AsString;
+          Result := Result + SmartGetFieldDisplayText(F);
         end;
         Delete(N, 1, I);
       until N = '';
