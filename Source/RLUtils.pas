@@ -16,11 +16,20 @@ uses
   QGraphics, QForms;
 {$endif}
 
+type
+  {@type TRLFieldDisplayTextEvent - Permite alterar o texto extraido de um campo antes da impressao.
+   Use este evento para descriptografar ou mascarar campos sensiveis no nivel da aplicacao. :/}
+  TRLFieldDisplayTextEvent = procedure(Field: TField; var Text: String) of object;
+
 {@var TempDir - Especifica aonde deverão ser criados os arquivos temporários.
  Na inicialização do sistema é atribuido um valor padrão a esta variável. Este valor pode ser alterado depois.
  No Windows o diretório padrão é "WINDOWS\TEMP", e no Linux é o "/tmp".
  @links GetTempFileName. :/}
 var TempDir: String = '.';
+
+{@var FieldDisplayTextFilter - Evento global usado por SmartGetFieldDisplayText para filtrar o texto de campos.
+ A aplicacao pode atribuir este evento para descriptografar campos gravados de forma criptografada. :/}
+var FieldDisplayTextFilter: TRLFieldDisplayTextEvent = nil;
 
 {@proc FreeObj - Libera objeto se não for nil e em seguida limpa a variável.
  @links FreePtr. :/}
@@ -1018,6 +1027,8 @@ begin
     Result := Field.AsString
   else
     Result := Field.DisplayText;
+  if Assigned(FieldDisplayTextFilter) then
+    FieldDisplayTextFilter(Field, Result);
 end;
 
 initialization
